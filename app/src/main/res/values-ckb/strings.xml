@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arabize Studio</string>
+    <string name="nav_home">سەرەکی</string>
+    <string name="nav_apps">بەرنامەکان</string>
+    <string name="nav_support">پشتیوانی</string>
+    <string name="nav_settings">ڕێکخستنەکان</string>
+    <string name="nav_voice">وەرگێڕانی دەنگی</string>
+    <string name="nav_about">دەربارە</string>
+    <string name="nav_history">مێژووی کردارەکان</string>
+    <string name="nav_help">یارمەتی</string>
+    <string name="nav_contact">پەیوەندیمان پێوە بکە</string>
+    <string name="settings_language">زمان</string>
+    <string name="lang_system">بەپێی سیستەم</string>
+    <string name="lang_ar">عەرەبی</string>
+    <string name="lang_en">ئینگلیزی</string>
+    <string name="lang_ckb">کوردی</string>
+</resources>

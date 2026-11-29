@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_apps">Uygulamalar</string>
+    <string name="nav_support">Destek</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="nav_voice">Sesli çeviri</string>
+    <string name="nav_about">Hakkında</string>
+    <string name="nav_history">Etkinlik günlüğü</string>
+    <string name="nav_help">Yardım</string>
+    <string name="nav_contact">Bize ulaşın</string>
+    <string name="settings_language">Dil</string>
+    <string name="lang_system">Sistem varsayılanı</string>
+</resources>

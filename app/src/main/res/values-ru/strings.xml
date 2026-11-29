@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Главная</string>
+    <string name="nav_apps">Приложения</string>
+    <string name="nav_support">Поддержка</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_voice">Голосовой перевод</string>
+    <string name="nav_about">О приложении</string>
+    <string name="nav_history">Журнал действий</string>
+    <string name="nav_help">Помощь</string>
+    <string name="nav_contact">Связаться с нами</string>
+    <string name="settings_language">Язык</string>
+    <string name="lang_system">Как в системе</string>
+</resources>

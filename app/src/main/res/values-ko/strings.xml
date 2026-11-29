@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">홈</string>
+    <string name="nav_apps">앱</string>
+    <string name="nav_support">지원</string>
+    <string name="nav_settings">설정</string>
+    <string name="nav_voice">음성 번역</string>
+    <string name="nav_about">앱 정보</string>
+    <string name="nav_history">활동 기록</string>
+    <string name="nav_help">도움말</string>
+    <string name="nav_contact">문의하기</string>
+    <string name="settings_language">언어</string>
+    <string name="lang_system">시스템 기본값</string>
+</resources>

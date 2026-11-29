@@ -1,0 +1,12 @@
+[
+  {"lang":"en","name":"English","url":"https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip","sizeMb":40,"sha256":""},
+  {"lang":"fr","name":"Français","url":"https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip","sizeMb":41,"sha256":""},
+  {"lang":"es","name":"Español","url":"https://alphacephei.com/vosk/models/vosk-model-small-es-0.42.zip","sizeMb":39,"sha256":""},
+  {"lang":"tr","name":"Türkçe","url":"https://alphacephei.com/vosk/models/vosk-model-small-tr-0.3.zip","sizeMb":35,"sha256":""},
+  {"lang":"ru","name":"Русский","url":"https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip","sizeMb":45,"sha256":""},
+  {"lang":"de","name":"Deutsch","url":"https://alphacephei.com/vosk/models/vosk-model-small-de-0.15.zip","sizeMb":45,"sha256":""},
+  {"lang":"ja","name":"日本語","url":"https://alphacephei.com/vosk/models/vosk-model-small-ja-0.22.zip","sizeMb":48,"sha256":""},
+  {"lang":"ko","name":"한국어","url":"https://alphacephei.com/vosk/models/vosk-model-small-ko-0.22.zip","sizeMb":82,"sha256":""},
+  {"lang":"zh","name":"中文","url":"https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip","sizeMb":42,"sha256":""},
+  {"lang":"ar","name":"العربية","url":null,"sizeMb":0,"sha256":""}
+]

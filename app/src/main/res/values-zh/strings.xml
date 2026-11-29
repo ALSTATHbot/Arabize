@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">首页</string>
+    <string name="nav_apps">应用</string>
+    <string name="nav_support">支持</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_voice">语音翻译</string>
+    <string name="nav_about">关于</string>
+    <string name="nav_history">活动日志</string>
+    <string name="nav_help">帮助</string>
+    <string name="nav_contact">联系我们</string>
+    <string name="settings_language">语言</string>
+    <string name="lang_system">跟随系统</string>
+</resources>

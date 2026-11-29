@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Startseite</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_support">Support</string>
+    <string name="nav_settings">Einstellungen</string>
+    <string name="nav_voice">Sprachübersetzung</string>
+    <string name="nav_about">Über</string>
+    <string name="nav_history">Aktivitätsprotokoll</string>
+    <string name="nav_help">Hilfe</string>
+    <string name="nav_contact">Kontakt</string>
+    <string name="settings_language">Sprache</string>
+    <string name="lang_system">Systemstandard</string>
+</resources>
